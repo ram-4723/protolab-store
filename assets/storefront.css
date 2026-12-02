@@ -1,0 +1,27 @@
+#cartPanel { position:fixed; inset:0 0 0 auto; margin:0; width:min(26rem,100%); max-width:100%; height:100dvh; max-height:100%; padding:1.5rem; border:0; background:#fffefa; color:#17211d; }
+#cartPanel:not([open]) { display:none }
+#cartPanel[open] { display:flex; flex-direction:column; animation:drawer-in .22s ease-out; }
+#cartPanel::backdrop { background:#17211d75 }
+@keyframes drawer-in { from {transform:translateX(100%)} }
+@media(prefers-reduced-motion:reduce){#cartPanel[open]{animation:none}}
+#cartPanel .cart-head,#cartPanel .cart-total {display:flex;align-items:center;justify-content:space-between;gap:1rem}
+#cartPanel .cart-items { flex:1;overflow:auto;padding-block:1rem }
+.drawer-line { display:grid;gap:.45rem;padding:1rem 0;border-bottom:1px solid #ddd }
+.drawer-line button,.cart-close { padding:.4rem .7rem;margin-right:.35rem;background:#fff;border:1px solid #bcc4bc;border-radius:4px;cursor:pointer }
+.catalog-tools { display:flex;align-items:end;gap:12px;flex-wrap:wrap }
+.catalog-tools label {display:grid;gap:.25rem}
+.catalog-tools input,.catalog-tools select {padding:.6rem;border:1px solid #a6b1a8;border-radius:4px;background:white;font:inherit}
+.kit-recipes {margin:0 0 16px}
+.kit-recipes button {border:1px solid #a6b1a8;border-radius:4px;background:#f2f5ed;padding:.5rem;margin:.25rem .25rem .25rem 0}
+@media(max-width:650px){
+  #projectGrid { display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:87%;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:12px }
+  #projectGrid > * {scroll-snap-align:start}
+}
+#installApp {font:inherit;padding:.45rem .7rem;cursor:pointer}
+
+.visual.has-gallery {display:block;min-width:0;align-self:start}
+.photo-track {display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.photo-track img {flex:0 0 100%;min-width:0;scroll-snap-align:start}
+.photo-controls {display:flex;justify-content:center;gap:.5rem;padding:.6rem}
+.photo-controls button {border:1px solid #a6b1a8;border-radius:4px;padding:.4rem .75rem;background:white;color:#17211d}
+.photo-controls button[aria-pressed=true] {background:#202d28;color:white}

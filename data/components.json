@@ -1,6 +1,7 @@
 [
   {
     "slug": "arduino-uno",
+    "illustration": "assets/illustrations/arduino-uno.svg",
     "name": "Arduino Uno R3",
     "category": "Boards & Controllers",
     "image": "assets/products/arduino-uno.webp",
@@ -38,6 +39,7 @@
   },
   {
     "slug": "hc-sr04",
+    "illustration": "assets/illustrations/hc-sr04.svg",
     "name": "HC-SR04 Ultrasonic Sensor (Pack of 2)",
     "category": "Sensors",
     "image": "assets/products/hc-sr04.webp",
@@ -96,6 +98,7 @@
   },
   {
     "slug": "esp32",
+    "illustration": "assets/illustrations/esp32.svg",
     "name": "ESP32 DevKit V1",
     "category": "Boards & Controllers",
     "image": "assets/products/esp32-development-board.png",
@@ -133,6 +136,7 @@
   },
   {
     "slug": "sg90-servo",
+    "illustration": "assets/illustrations/sg90-servo.svg",
     "name": "SG90 Micro Servo",
     "category": "Motors & Actuators",
     "image": "assets/products/sg90-servo.webp",
@@ -187,6 +191,7 @@
   },
   {
     "slug": "dht11",
+    "illustration": "assets/illustrations/dht11.svg",
     "name": "DHT11 Temperature & Humidity Sensor Module",
     "category": "Sensors",
     "image": "assets/products/dht11.webp",
@@ -233,6 +238,7 @@
   },
   {
     "slug": "relay-module",
+    "illustration": "assets/illustrations/relay-module.svg",
     "name": "5 V Single-Channel Relay Module",
     "category": "Motors & Actuators",
     "image": "assets/products/relay-module.webp",
@@ -279,6 +285,7 @@
   },
   {
     "slug": "jumper-wires",
+    "illustration": "assets/illustrations/jumper-wires.svg",
     "name": "Jumper Wire Set (30 Pieces)",
     "category": "Prototyping Essentials",
     "image": "assets/products/jumper-wire-set.webp",
@@ -757,6 +764,7 @@
   },
   {
     "slug": "breadboard",
+    "illustration": "assets/illustrations/breadboard.svg",
     "name": "400-Point Solderless Breadboard",
     "category": "Prototyping Essentials",
     "image": "assets/products/400-tie-points-breadboard.webp",

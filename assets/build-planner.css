@@ -1,0 +1,64 @@
+.build-planner {
+  margin: 24px 0;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.build-planner summary {
+  padding: 16px 20px;
+  cursor: pointer;
+  font: 700 1rem var(--display);
+}
+.planner-body { padding: 0 20px 20px; }
+.planner-fields, .planner-picker, .planner-footer, .planner-row {
+  display: flex;
+  align-items: end;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.build-planner label { display: grid; gap: 5px; font-size: .85rem; }
+.planner-fields label, .planner-picker label { flex: 1 1 180px; min-width: 0; }
+.build-planner input, .build-planner select {
+  font: inherit;
+  color: var(--ink);
+  background: white;
+  border: 1px solid #a6b1a8;
+  border-radius: 4px;
+  padding: 9px;
+  width: 100%;
+}
+.planner-picker { margin-top: 16px; }
+.build-planner ul { list-style: none; padding: 0; }
+.planner-row { align-items: center; padding: 12px 0; border-top: 1px solid var(--line); }
+.planner-row strong { flex: 1 1 190px; }
+.planner-row input[type=number] { width: 5rem; }
+.planner-row label:has([type=checkbox]) { display: flex; align-items: center; }
+.planner-row input[type=checkbox] { width: auto; }
+.planner-remove { background: none; border: 0; text-decoration: underline; }
+.planner-footer { align-items: center; justify-content: space-between; }
+#buildBalance, #buildStatus { font-size: .85rem; }
+#buildBalance[data-over=true] { color: #973c25; }
+#buildStatus:empty { margin: 0; }
+.build-planner .btn { background: var(--green); color: var(--ink); border: 1px solid var(--ink); }
+.build-planner .btn:disabled { opacity: .5; cursor: default; }
+
+.comparison-picks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 12px;
+}
+.comparison-picks label { min-width: 0; }
+.build-planner .comparison-toggle { display: flex; align-items: center; gap: 8px; margin: 16px 0; }
+.comparison-toggle input[type=checkbox] { width: auto; }
+.comparison-scroll { overflow-x: auto; }
+.comparison-scroll table { width: 100%; border-collapse: collapse; }
+.comparison-scroll th, .comparison-scroll td {
+  padding: 10px;
+  min-width: 8rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.comparison-scroll thead { background: var(--paper); }
+.comparison-scroll .btn { white-space: nowrap; }
+#comparisonNote:empty { display: none; }

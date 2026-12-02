@@ -1,10 +1,7 @@
+import {products} from './catalog.js';
 (() => {
   const trigger = document.getElementById('searchBtn');
-  const data = document.getElementById('componentData');
-  if (!trigger || !data) return;
-
-  let products = [];
-  try { products = JSON.parse(data.textContent); } catch { return; }
+  if (!trigger) return;
 
   const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
